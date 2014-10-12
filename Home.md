@@ -21,8 +21,9 @@
 [[http://a.rtb.grvcdn.com/t/301x119/North/?url=http%3A%2F%2Fi.huffpost.com%2Fgen%2F2158182%2Fthumbs%2Fn-ROYALS-ORIOLES-medium.jpg]]
 
 ## path links
-
+#### Semi local github but not this project or owner
 * [Release Notes](/mbostock/d3/releases)
+* [test local link](test.md)
 
 ## what we learned so far
 
