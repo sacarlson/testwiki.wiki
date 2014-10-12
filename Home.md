@@ -42,3 +42,4 @@ by adding code type at the top like Javascript it will highlight code inside the
 * links can be local, semi local from other github projects or full path links and images
 * the local links don't need the .md at the end but the files include them example test.md.md
 * put two astris  **around**  any text make that text bold face
+* you can make tables with <td>  stuf but I can't figure it out and didn't need it yet
