@@ -2,9 +2,10 @@
 
 ## try these things
 
-## different headers
+## different headers and font changes
 
-* like this one the '*'
+* like this one the '*' to add bullets
+* and **This does**  something by adding two astris "**" at front and rear of section
 
 #single number
 
