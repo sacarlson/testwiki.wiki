@@ -27,6 +27,13 @@
 * [test local link](test.md)
 * [test local link with no md](test)
 
+## add boxes around stuf
+like the box bellow
+```
+this can get fancy
+by adding code type at the top like Javascript it will highlight code inside the box
+```
+
 ## what we learned so far
 
 * Seems the more "#" we put at the front of a line the smaller the font gets
