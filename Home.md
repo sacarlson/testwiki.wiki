@@ -39,8 +39,8 @@ this is just a test table
 
 <tr height="207" >
 
-<td width="206" >
-<img src="png/mini-isp-minimal.png" alt="description here" />
+<td width="206" height="206" >
+<img src="png/mini-isp-minimal.png" >
 </td>
 
 <td>
