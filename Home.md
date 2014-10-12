@@ -24,6 +24,7 @@
 #### Semi local github but not this project or owner
 * [Release Notes](/mbostock/d3/releases)
 * [test local link](test.md)
+* [test local link with no md](test)
 
 ## what we learned so far
 
