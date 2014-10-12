@@ -33,6 +33,24 @@ like the box bellow
 this can get fancy
 by adding code type at the top like Javascript it will highlight code inside the box
 ```
+## tables
+this is just a test table
+<table border="1">
+
+<tr height="207" valign="top">
+
+<td width="207" >
+<img src="png/mini-isp-minimal.png" alt="description here" />
+</td>
+
+<td>
+This text is in the table data cell on the right.
+added line
+</td>
+
+</tr>
+
+</table>
 
 ## what we learned so far
 
