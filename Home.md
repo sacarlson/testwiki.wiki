@@ -14,7 +14,7 @@
 
 ## image links
 [[png/mini-isp-minimal.png]]
-[[https://camo.githubusercontent.com/dbaf877e0e81e571ae42fa1f6e1115bf052f72ca/687474703a2f2f64336a732e6f72672f65782f627562626c652e706e67]]
+[[http://a.rtb.grvcdn.com/t/301x119/North/?url=http%3A%2F%2Fi.huffpost.com%2Fgen%2F2158182%2Fthumbs%2Fn-ROYALS-ORIOLES-medium.jpg]]
 
 ## path links
 
