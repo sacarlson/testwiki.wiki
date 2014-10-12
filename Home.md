@@ -13,6 +13,7 @@
 ### triple number '###'
 
 ## image links
+#### test of a local wiki image "png/mini-isp-minimal.png"
 [[png/mini-isp-minimal.png]]
 
 #### Test from a none local site to an image
