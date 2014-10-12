@@ -33,3 +33,4 @@
 * Put a "*" at the front of the line adds the bullet symbol dot to the front
 * links can be local, semi local from other github projects or full path links and images
 * the local links don't need the .md at the end but the files include them example test.md.md
+* put "**"  "**"  **around** any text make that text bold face
