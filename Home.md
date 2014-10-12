@@ -5,6 +5,7 @@
 ## different headers
 
 ## image links
+[[png/mini-isp-minimal.png]]
 
 ## path links
 
