@@ -65,22 +65,12 @@ a
 
 test
 
-###well that still puts two lines bettween each so I'm stuck with using bullets then?
-how about:
-!a
-@b
-$c
-%d
-^e
-&f
-(g
-)h
--i
-###otherwise stick to bullets
+
+###otherwise stick to bullets that you can also indent
 * this
-* is 
-* the 
-* best
+  * is 
+    * the 
+    * best
 
 ### or maybe more "#"
 ##### this is with 5 numbers
