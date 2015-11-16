@@ -76,8 +76,13 @@ $c
 (g
 )h
 -i
-otherwise stick to
+###otherwise stick to bullets
 *this
 *is 
 *the 
 *best
+
+### or maybe more "#"
+##### this is with 5 numbers
+###### this is with 6 numbers
+########## this is with 10 numbers signs "#"
