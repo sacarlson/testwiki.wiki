@@ -54,7 +54,7 @@ single
 return
 yup same problem here
 
-## so lets try double return after each word then
+### so lets try double return after each word then
 this
 
 is
@@ -64,3 +64,20 @@ just
 a
 
 test
+
+###well that still puts two lines bettween each so I'm stuck with using bullets then?
+how about:
+!a
+@b
+$c
+%d
+^e
+&f
+(g
+)h
+-i
+otherwise stick to
+*this
+*is 
+*the 
+*best
