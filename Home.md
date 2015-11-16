@@ -77,10 +77,10 @@ $c
 )h
 -i
 ###otherwise stick to bullets
-*this
-*is 
-*the 
-*best
+* this
+* is 
+* the 
+* best
 
 ### or maybe more "#"
 ##### this is with 5 numbers
